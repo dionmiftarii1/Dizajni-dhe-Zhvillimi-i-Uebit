@@ -146,3 +146,27 @@ form button {
     color: green;
     font-weight: bold;
 }
+
+
+#contact {
+    background-color: #e8f1fa;
+}
+
+#contact form {
+    max-width: 500px;
+    margin: 20px auto;
+}
+
+#contact textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 5px;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+#contactResult {
+    color: green;
+    font-weight: bold;
+}
