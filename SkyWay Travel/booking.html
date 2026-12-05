@@ -1,0 +1,95 @@
+
+<!DOCTYPE html>
+<html lang="sq">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Rezervo - SkyWay Travel</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <h1>SkyWay Travel</h1>
+        <p>Udhetimi yt fillon ketu!</p>
+    </header>
+
+    <nav>
+        <a href="index.html">Ballina</a>
+        <a href="index.html#destinacionet">Destinacionet</a>
+        <a href="index.html#ofertat">Ofertat</a>
+        <a href="booking.html">Rezervo</a>
+    </nav>
+
+    <main>
+        <section>
+            <h2>Rezervo udhetimin tend</h2>
+            <p>Ploteso formularin per te rezervuar udhetimin.</p>
+
+            <form id="bookingForm">
+
+                <label for="emri">Emri dhe mbiemri:</label>
+                <input type="text" id="emri" required>
+
+                <br><br>
+
+                <label for="email">Email:</label>
+                <input type="email" id="email" required>
+
+                <br><br>
+
+                <label for="destinacioni">Zgjedh destinacionin:</label>
+                <select id="destinacioni" required>
+                    <option value="">Zgjedh destinacionin</option>
+                    <option value="Paris">Paris</option>
+                    <option value="Dubai">Dubai</option>
+                    <option value="Londer">Londer</option>
+                    <option value="Rome">Rome</option>
+                </select>
+
+                <br><br>
+
+                <label for="data">Data e udhetimit:</label>
+                <input type="date" id="data" required>
+
+                <br><br>
+
+                <label for="personat">Numri i personave:</label>
+                <input type="number" id="personat" min="1" max="10" required>
+
+                <br><br>
+
+                <p>Klasa e udhetimit:</p>
+
+                <input type="radio" name="klasa" value="Ekonomike" required>
+                <label>Ekonomike</label>
+
+                <input type="radio" name="klasa" value="Biznes">
+                <label>Biznes</label>
+
+                <br><br>
+
+                <input type="checkbox" id="kushtet" required>
+                <label for="kushtet">Pajtohem me kushtet e rezervimit.</label>
+
+                <br><br>
+
+                <button type="submit" class="butoni">
+                    Rezervo tani
+                </button>
+
+            </form>
+
+            <p id="mesazhi"></p>
+
+        </section>
+    </main>
+
+    <footer>
+        <p>© 2026 SkyWay Travel. Te gjitha te drejtat e rezervuara.</p>
+    </footer>
+
+    <script src="script.js"></script>
+
+</body>
+</html>
