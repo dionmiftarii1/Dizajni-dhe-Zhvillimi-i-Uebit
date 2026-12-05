@@ -89,3 +89,26 @@ if (formulari) {
         }
     });
 }
+
+
+const contactForm = document.getElementById("contactForm");
+
+if (contactForm) {
+    contactForm.addEventListener("submit", function(event) {
+        event.preventDefault();
+
+        const emri = document.getElementById("contactName").value.trim();
+        const email = document.getElementById("contactEmail").value.trim();
+        const mesazhi = document.getElementById("contactMessage").value.trim();
+
+        if (emri === "" || email === "" || mesazhi === "") {
+            document.getElementById("contactResult").textContent =
+                "Ju lutem plotesoni te gjitha fushat!";
+        } else {
+            document.getElementById("contactResult").textContent =
+                "Faleminderit " + emri + "! Mesazhi juaj u regjistrua.";
+
+            contactForm.reset();
+        }
+    });
+}
